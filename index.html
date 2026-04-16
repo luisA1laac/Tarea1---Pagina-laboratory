@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Laboratorio Clínico - Agendar Cita</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo">LABORATORIO CLÍNICO</div>
+      </div>
+      <nav class="nav-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#agenda">Agenda tu Cita</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <div class="contact-phone">Llámamos: <strong>55 1234 5678</strong></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-grid container">
+        <div class="hero-copy">
+          <p class="eyebrow">Bienvenido al</p>
+          <h1>Laboratorio de Análisis Clínicos</h1>
+          <p class="hero-text">Cuidamos de tu salud con atención profesional y citas rápidas.</p>
+          <button class="primary-btn" id="scrollToAgenda">Agendar Cita</button>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-card">
+            <div class="hero-card-title">Agenda tu Cita</div>
+            <div class="hero-card-body">
+              <div class="detail"><span>Fecha:</span> <span id="heroDate">-</span></div>
+              <div class="detail"><span>Servicio:</span> <span id="heroService">-</span></div>
+              <div class="detail"><span>Horario:</span> <span id="heroTime">-</span></div>
+            </div>
+            <button class="secondary-btn" id="heroConfirm">Confirmar Cita</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="info-cards container" id="servicios">
+      <article class="info-card">
+        <h2>Nuestros Servicios</h2>
+        <p>Ver estudios disponibles y selecciona el análisis que necesitas.</p>
+      </article>
+      <article class="info-card">
+        <h2>Horario</h2>
+        <p>Lun - Sáb: 7:00 AM - 5:00 PM</p>
+      </article>
+      <article class="info-card">
+        <h2>Calendario</h2>
+        <p>Selecciona tu fecha y hora en el formulario.</p>
+      </article>
+    </section>
+
+    <section class="booking-section container" id="agenda">
+      <div class="booking-panel">
+        <div class="booking-header">
+          <h2>Agenda tu Cita</h2>
+          <p>Selecciona servicio, fecha y hora. Guardaremos tu cita localmente.</p>
+        </div>
+
+        <form id="bookingForm" class="booking-form">
+          <div class="field-group">
+            <label for="name">Nombre completo</label>
+            <input type="text" id="name" name="name" placeholder="Ej. María Pérez" required />
+          </div>
+          <div class="field-group">
+            <label for="email">Correo electrónico</label>
+            <input type="email" id="email" name="email" placeholder="Ej. nombre@mail.com" required />
+          </div>
+          <div class="field-group">
+            <label for="phone">Teléfono</label>
+            <input type="tel" id="phone" name="phone" placeholder="55 1234 5678" required />
+          </div>
+          <div class="field-group">
+            <label for="service">Servicio</label>
+            <select id="service" name="service" required></select>
+          </div>
+          <div class="field-group">
+            <label for="date">Fecha</label>
+            <input type="date" id="date" name="date" required />
+          </div>
+          <div class="field-group">
+            <label for="time">Hora</label>
+            <select id="time" name="time" required></select>
+          </div>
+          <button type="submit" class="primary-btn">Reservar Cita</button>
+        </form>
+
+        <div class="notification" id="notification"></div>
+      </div>
+
+      <aside class="summary-panel">
+        <div class="summary-box">
+          <h3>Servicios disponibles</h3>
+          <ul id="serviceList"></ul>
+        </div>
+        <div class="summary-box">
+          <h3>Citas en el local</h3>
+          <div id="appointmentsSummary">No hay citas aún.</div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="contact-section container" id="contacto">
+      <div class="contact-card">
+        <h2>Contáctanos</h2>
+        <p>Teléfono: 55 1234 5678</p>
+        <p>Email: info@laboratorioclinico.com</p>
+      </div>
+      <div class="contact-card">
+        <h2>Ubicación</h2>
+        <p>Visítanos en la dirección del laboratorio.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© 2026 Laboratorio Clínico. Reservas sin base de datos, solo localStorage.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
